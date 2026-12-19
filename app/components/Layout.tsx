@@ -172,7 +172,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                 <span className="text-white text-xl font-semibold">Bruin Health Consulting</span>
               </div>
               <p className="text-white text-sm max-w-md">
-                UCLA's first and foremost student-run healthcare consulting organization. Committed to excellence, driven by impact.
+                UCLA's first and foremost student-run healthcare consulting organization.
               </p>
             </div>
             
