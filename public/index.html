@@ -510,6 +510,7 @@ footer{background:var(--ink);color:var(--band-muted);padding-block:64px 40px;fon
       <button role="tab" id="tab-exec" aria-selected="false" data-filter="Executive board">Executive board</button>
       <button role="tab" id="tab-dir" aria-selected="false" data-filter="Director">Directors</button>
       <button role="tab" id="tab-con" aria-selected="false" data-filter="Consultant">Consultants</button>
+      <button role="tab" id="tab-adv" aria-selected="false" data-filter="Advisor">Advisors</button>
     </div>
     <div class="people" id="people"></div>
   </div></div>
@@ -680,10 +681,11 @@ footer{background:var(--ink);color:var(--band-muted);padding-block:64px 40px;fon
   });
 
   // People (placeholders) + filter tabs
-  var E='Executive board',D='Director',C='Consultant';
+  var E='Executive board',D='Director',C='Consultant',A='Advisor';
   var roster=[['Roma Jasmin Patel','Co-President',E,'roma-patel'],['Alan Zhong','Co-President',E,'alan-zhong'],['Samantha Young','Executive Vice President',E,'samantha-young'],
-    ['Dhruti Halambi','Director of Events',D,'dhruti-halambi'],['Fiona Law','Director of Finance',D,'fiona-law'],['Kyle Fukumoto','Director of Recruitment',D,'kyle-fukumoto'],['Sunny Yao','Director of Marketing',D,'sunny-yao'],
-    ['Aanya Sharma',C,C,'aanya-sharma'],['Abigail Fan',C,C,'abigail-fan'],['Agasthya Kothuri',C,C,'agasthya-kothuri'],['Avery Tucker',C,C,'avery-tucker'],['Ayetra Sarkar',C,C,'ayetra-sarkar'],['Franco Rodriguez',C,C,'franco-rodriguez'],['Katherine Li',C,C,'katherine-li'],['Maxwell Lin',C,C,'maxwell-lin'],['Selin Posacioglu',C,C,'selin-posacioglu'],['Sofia Valdez',C,C,'sofia-valdez'],['Tessa Hao',C,C,'tessa-hao'],['Venkata Siva Ramisetty',C,C,'vsr']];
+    ['Dhruti Halambi','Director of Events',D,'dhruti-halambi'],['Fiona Law','Director of Finance',D,'fiona-law'],['Kyle Fukumoto','Director of Recruitment',D,'kyle-fukumoto'],['Aiden Delahanty','Director of Research',D,'aiden-delahanty'],['Sunny Yao','Director of Marketing',D,'sunny-yao'],
+    ['Aanya Sharma',C,C,'aanya-sharma'],['Abigail Fan',C,C,'abigail-fan'],['Addison Perry',C,C,'addison-perry'],['Agasthya Kothuri',C,C,'agasthya-kothuri'],['Alexander Loos',C,C,'alexander-loos'],['Alice Mardanian',C,C,'alice-mardanian'],['Angela Magtoto',C,C,'angela-magtoto'],['Avery Tucker',C,C,'avery-tucker'],['Ayetra Sarkar',C,C,'ayetra-sarkar'],['Bruno Faoro',C,C,'bruno-faoro'],['Eddy Yao',C,C,'eddy-yao'],['Ethan Zheng',C,C,'ethan-zheng'],['Franco Rodriguez',C,C,'franco-rodriguez'],['Glynnis Leong',C,C,'glynnis-leong'],['Katherine Li',C,C,'katherine-li'],['Mahi Patel',C,C,'mahi-patel'],['Maxwell Lin',C,C,'maxwell-lin'],['Mia Bravo',C,C,'mia-bravo'],['Michael Makhoul',C,C,'michael-makhoul'],['Nikhil Sunkad',C,C,'nikhil-sunkad'],['Selin Posacioglu',C,C,'selin-posacioglu'],['Sofia Valdez',C,C,'sofia-valdez'],['Suvan Yerramilli',C,C,'suvan-yerramilli'],['Tessa Hao',C,C,'tessa-hao'],['Tiffany Wang',C,C,'tiffany-wang'],['Venkata Siva Ramisetty',C,C,'vsr'],['Vivienne Chador',C,C,'vivienne-chador'],
+    ['Ganesh Venumbaka',A,A,'ganesh-venumbaka'],['Kiersten Roth',A,A,'kiersten-roth']];
   var people=document.getElementById('people');
   people.innerHTML=roster.map(function(r){return '<div class="person" data-group="'+r[2]+'"><div class="avatar"><img src="img/team/'+r[3]+'.jpg" alt="'+r[0]+'" loading="lazy"></div><b>'+r[0]+'</b><span>'+r[1]+'</span></div>'}).join('');
   document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){
