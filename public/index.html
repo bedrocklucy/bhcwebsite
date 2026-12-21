@@ -378,7 +378,7 @@ footer{background:var(--ink);color:var(--band-muted);padding-block:64px 40px;fon
 @media (max-width:720px){.foot{grid-template-columns:1fr 1fr}.foot>:first-child{grid-column:1/-1}}
 
 /* Motion */
-.view[hidden]{display:none}
+[hidden]{display:none!important}
 @media (prefers-reduced-motion:no-preference){
   .hero-top>*{animation:rise .9s var(--ease) both}
   .hero-top>*:nth-child(2){animation-delay:.08s}.hero-top>*:nth-child(3){animation-delay:.16s}.hero-top>*:nth-child(4){animation-delay:.24s}
@@ -446,7 +446,7 @@ footer{background:var(--ink);color:var(--band-muted);padding-block:64px 40px;fon
       <div class="stack reveal" style="gap:24px">
         <span class="eyebrow">Who we are</span>
         <p class="statement">UCLA's premier student&#8209;run consulting organization, delivering strategy at the intersection of <em>healthcare</em>, <em>business</em> and <em>technology</em>.</p>
-        <p class="lede">Join a team of driven UCLA students solving real problems for real healthcare and technology clients. We're also the founding chapter of the Collegiate Health Consulting Alliance.</p>
+        <p class="lede">Join a team of driven UCLA students solving real problems for real healthcare and technology clients.</p>
         <div class="btn-row"><a class="btn btn-gold" href="#join">Learn how to join <span class="arr">→</span></a></div>
       </div>
       <figure class="who-photo reveal"><img src="img/ds5a0014.jpg" alt="BHC members in business attire on campus"><figcaption>Strategy. Community. Impact.</figcaption></figure>
@@ -482,7 +482,7 @@ footer{background:var(--ink);color:var(--band-muted);padding-block:64px 40px;fon
   </div></div>
 
   <div class="section" style="padding-top:0"><div class="wrap">
-    <div class="head reveal"><div><span class="eyebrow">Research Group</span><h2>We help you get published</h2><p class="lede">Our Research Group pairs UCLA undergraduates with mentors to design a project, write it up and present it at conferences.</p></div></div>
+    <div class="head reveal"><div><span class="eyebrow">Research</span><h2>We help you get published</h2><p class="lede">We pair UCLA undergraduates with mentors to design, write up and present a project at conferences.</p></div></div>
     <div class="research">
       <div class="tile photo reveal" style="min-height:380px"><img src="img/img_6458.jpg" alt="Two BHC researchers beside their poster"><span class="cap">Society for Neuroscience 2025</span></div>
       <div class="tile ink reveal spot">
@@ -497,7 +497,7 @@ footer{background:var(--ink);color:var(--band-muted);padding-block:64px 40px;fon
 
   <div class="dark grid-bg section"><div class="wrap cta reveal">
     <div><span class="eyebrow">Careers</span><h2>Bruin Health Consulting takes you <span class="gold">places</span></h2><p class="lede">Members go on to consulting, medicine, biotech and health tech. Start with a winter project.</p></div>
-    <div class="btn-row"><a class="btn btn-gold" href="#join">Apply Now <span class="arr">→</span></a><a class="btn btn-ghost" href="#careers">Explore Careers</a></div>
+    <div class="btn-row"><a class="btn btn-gold" href="#join">Apply Now <span class="arr">→</span></a></div>
   </div></div>
 </section>
 
@@ -521,10 +521,10 @@ footer{background:var(--ink);color:var(--band-muted);padding-block:64px 40px;fon
   <div class="section"><div class="wrap">
     <div class="head reveal"><div><span class="eyebrow">The member experience</span><h2>Four ways you grow here</h2></div></div>
     <div class="bento">
-      <div class="tile s3 reveal spot"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7l10-4 10 4-10 4z"/><path d="M6 9v6c3 2 9 2 12 0V9"/></svg></div><h3>Training</h3><p>Learn the consulting toolkit: problem framing, analysis and client-ready slides.</p></div>
+      <div class="tile s3 reveal spot"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7l10-4 10 4-10 4z"/><path d="M6 9v6c3 2 9 2 12 0V9"/></svg></div><h3>Professional development</h3><p>Sharpen your consulting and technical skills through workshops, guest speakers and firm visits with industry professionals.</p></div>
       <div class="tile ink s3 reveal spot"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/></svg></div><h3>Client projects</h3><p>Work with hospitals, biotech firms and health tech startups on real engagements.</p></div>
-      <div class="tile ink s3 reveal spot"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4 19a1.5 1.5 0 001.3 2h13.4a1.5 1.5 0 001.3-2L14 9V3"/></svg></div><h3>Research Group</h3><p>Pursue independent research with mentorship, from methods to conference posters.</p></div>
-      <div class="tile s3 reveal spot"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M15 15c3 0 6 1.5 6 4"/></svg></div><h3>Community</h3><p>Join a chapter of the national Collegiate Health Consulting Alliance.</p></div>
+      <div class="tile ink s3 reveal spot"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4 19a1.5 1.5 0 001.3 2h13.4a1.5 1.5 0 001.3-2L14 9V3"/></svg></div><h3>Research</h3><p>Pursue independent research with mentorship, from methods to conference posters.</p></div>
+      <div class="tile s3 reveal spot"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M15 15c3 0 6 1.5 6 4"/></svg></div><h3>Community</h3><p>Find your people at chapter socials and retreats.</p></div>
     </div>
   </div></div>
 </section>
@@ -554,7 +554,7 @@ footer{background:var(--ink);color:var(--band-muted);padding-block:64px 40px;fon
     <div class="progress steps" id="proc-bar"><i></i></div>
     <div class="process five" id="proc">
       <div class="tile reveal"><div class="step-top"><span class="step-n">1</span><span class="wk">Weeks 1–2</span></div><h3>Kickoff &amp; scoping</h3><p>Align on objectives, success criteria and research scope.</p></div>
-      <div class="tile reveal"><div class="step-top"><span class="step-n">2</span><span class="wk">Weeks 3–4</span></div><h3>Market &amp; competitor research</h3><p>Early-stage market mapping and the competitive landscape.</p></div>
+      <div class="tile reveal"><div class="step-top"><span class="step-n">2</span><span class="wk">Weeks 3–4</span></div><h3>Preliminary research</h3><p>Early-stage market mapping and the competitive landscape.</p></div>
       <div class="tile reveal"><div class="step-top"><span class="step-n">3</span><span class="wk">Week 5</span></div><h3>Midpoint deliverable</h3><p>Share initial findings and gather your feedback.</p></div>
       <div class="tile reveal"><div class="step-top"><span class="step-n">4</span><span class="wk">Weeks 6–9</span></div><h3>Deep-dive analysis</h3><p>Incorporate feedback, refine insights and build recommendations.</p></div>
       <div class="tile reveal"><div class="step-top"><span class="step-n">5</span><span class="wk">Week 10</span></div><h3>Final deliverable</h3><p>A polished report with strategy, insights and next steps.</p></div>
@@ -600,7 +600,7 @@ footer{background:var(--ink);color:var(--band-muted);padding-block:64px 40px;fon
     <div class="head reveal"><div><span class="eyebrow">Schedule</span><h2>Recruitment timeline</h2><p class="lede">All times Pacific.</p></div></div>
     <ol class="timeline">
       <li class="reveal"><span class="t-dot">1</span><div class="t-card"><div><h3>Applications open</h3><p>The application form goes live.</p></div><span class="t-date"><b>Sun, Jan 3</b><small>12 pm</small></span></div></li>
-      <li class="reveal"><span class="t-dot">2</span><div class="t-card"><div><h3>Info session</h3><p>Meet members, hear about client projects and the Research Group, and ask questions.</p></div><span class="t-date"><b>Wed, Jan 6</b><small>7–9 pm</small></span></div></li>
+      <li class="reveal"><span class="t-dot">2</span><div class="t-card"><div><h3>Info session</h3><p>Meet members, hear about client projects and research, and ask questions.</p></div><span class="t-date"><b>Wed, Jan 6</b><small>7–9 pm</small></span></div></li>
       <li class="reveal"><span class="t-dot">3</span><div class="t-card"><div><h3>Meet &amp; Greet BHC</h3><p>Get to know current members in a relaxed setting.</p></div><span class="t-date"><b>Fri, Jan 8</b><small>7–9 pm</small></span></div></li>
       <li class="reveal"><span class="t-dot">4</span><div class="t-card"><div><h3>Applications close</h3><p>Last chance to submit the application form.</p></div><span class="t-date"><b>Fri, Jan 8</b><small>11:59 pm</small></span></div></li>
       <li class="reveal"><span class="t-dot">5</span><div class="t-card"><div><h3>Coffee chat round</h3><p>One-on-one conversations with current members.</p></div><span class="t-date"><b>Wed, Jan 13</b></span></div></li>
@@ -620,13 +620,12 @@ footer{background:var(--ink);color:var(--band-muted);padding-block:64px 40px;fon
     <aside class="faq-side"><h3>Can't find your answer?</h3><p style="color:var(--muted)">Send us a message and a member will get back to you.</p><a class="btn btn-gold" href="#contact" style="align-self:flex-start">Contact Us <span class="arr">→</span></a></aside>
     <div class="faq">
       <h2>General</h2>
-      <details open><summary>What is Bruin Health Consulting?</summary><div class="ans"><p>BHC is UCLA's student-run consulting organization focused on healthcare and technology, and the founding chapter of the Collegiate Health Consulting Alliance.</p></div></details>
+      <details open><summary>What is Bruin Health Consulting?</summary><div class="ans"><p>BHC is UCLA's student-run consulting organization focused on healthcare and technology.</p></div></details>
       <details><summary>Who are your clients?</summary><div class="ans"><p>Hospitals, pharmaceutical companies, biotech firms, health tech startups and clinical research organizations. Clients include Medtronic, GE HealthCare, AbbVie, AstraZeneca, Roche, Deloitte, Abbott, Baxter, UCLA Health and the U.S. Department of Veterans Affairs.</p></div></details>
-      <details><summary>What is the Research Group?</summary><div class="ans"><p>A BHC program that helps undergraduates pursue independent research, with mentorship from framing a question through presenting at conferences.</p></div></details>
       <h2>Recruitment</h2>
       <details><summary>When do you recruit?</summary><div class="ans"><p>We're recruiting now for winter projects. Winter applications open Sunday, January 3 at noon and close Friday, January 8 at midnight.</p></div></details>
-      <details><summary>Do I need healthcare or consulting experience?</summary><div class="ans"><p><span class="ph">Answer to add</span></p></div></details>
-      <details><summary>What is the time commitment?</summary><div class="ans"><p><span class="ph">Answer to add</span></p></div></details>
+      <details><summary>Do I need healthcare or consulting experience?</summary><div class="ans"><p>No. We're looking for students with a genuine interest in healthcare and business. We'll teach you the rest.</p></div></details>
+      <details><summary>What is the time commitment?</summary><div class="ans"><p>About 1 hour a week for general meetings. Client projects take 1–4 hours a week, depending on the project.</p></div></details>
       <details><summary>How do I apply?</summary><div class="ans"><p>Fill out the application form linked on the Join Us page.</p></div></details>
     </div>
   </div></div>
