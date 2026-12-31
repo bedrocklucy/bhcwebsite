@@ -2,6 +2,7 @@ import './globals.css';
 import type { Metadata } from 'next';
 import Layout from './components/Layout';
 import { IBM_Plex_Sans, Libre_Baskerville } from 'next/font/google';
+import { Analytics } from '@vercel/analytics/next';
 
 const plexSans = IBM_Plex_Sans({
   subsets: ['latin'],
@@ -29,6 +30,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${plexSans.variable} ${libreBaskerville.variable} font-sans`}>
         <Layout>{children}</Layout>
+        <Analytics />
       </body>
     </html>
   );
